@@ -3073,5 +3073,30 @@
         "up": true
       }
     }
+  },
+  {
+    "time": "2027-01-01T12:34:34Z",
+    "sites": {
+      "Lumira": {
+        "code": 200,
+        "ms": 549,
+        "up": true
+      },
+      "Link Checker": {
+        "code": 200,
+        "ms": 142,
+        "up": true
+      },
+      "Site Speed": {
+        "code": 200,
+        "ms": 173,
+        "up": true
+      },
+      "Link Preview": {
+        "code": 200,
+        "ms": 119,
+        "up": true
+      }
+    }
   }
 ]
